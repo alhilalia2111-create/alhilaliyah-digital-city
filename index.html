@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1167b1">
+  <meta name="description" content="بوابة تعليمية رقمية لمدينة الهلالية، ولاية الجزيرة، السودان">
+  <title>مدينة الهلالية الرقمية</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="التنقل الرئيسي">
+      <a class="brand" href="#top" aria-label="الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M24 5 6 15v18l18 10 18-10V15L24 5Z"/><path d="M24 11v26M12 18l12 7 12-7M12 30l12-7 12 7"/></svg>
+        </span>
+        <span><strong>مدينة الهلالية الرقمية</strong><small>AL-HILALIYAH DIGITAL CITY</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="فتح القائمة">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a class="active" href="#home">الرئيسية</a>
+        <a href="#subjects">المواد</a>
+        <a href="#lessons">الدروس</a>
+        <a href="#library">المكتبة</a>
+        <a href="#news">الأخبار</a>
+        <a href="#teachers">المعلّمون</a>
+      </div>
+      <button class="icon-button theme-toggle" type="button" aria-label="تفعيل الوضع الليلي" title="الوضع الليلي">
+        <svg class="moon-icon" viewBox="0 0 24 24"><path d="M20 15.2A9 9 0 0 1 8.8 4 9 9 0 1 0 20 15.2Z"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">بوابتك للتعلم والابتكار</span>
+          <h1>نتعلم اليوم...<br><span>لنصنع مستقبل الغد</span></h1>
+          <p>منصة تعليمية رقمية حديثة تخدم طلاب ومعلمي وأولياء أمور مدينة الهلالية بولاية الجزيرة.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#subjects">ابدأ التعلم</a>
+            <a class="button button-outline" href="#lessons">استكشف الدروس</a>
+            <a class="button button-text" href="#library">المكتبة التعليمية <span>←</span></a>
+          </div>
+          <div class="hero-stats" aria-label="إحصاءات المنصة">
+            <div><strong>8</strong><span>مجالات تعليمية</span></div>
+            <div><strong>+30</strong><span>نشاطاً ودراسة</span></div>
+            <div><strong>100%</strong><span>تعليم متاح</span></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="رسم توضيحي للتعلم الرقمي">
+          <div class="visual-grid"></div>
+          <div class="learning-card main-card">
+            <div class="mini-window"><i></i><i></i><i></i></div>
+            <div class="code-lines"><span></span><span></span><span></span><span></span></div>
+            <div class="progress-ring"><span>78%</span></div>
+          </div>
+          <div class="floating-card card-a"><b>AI</b><span>الذكاء الاصطناعي</span></div>
+          <div class="floating-card card-b"><b>&lt;/&gt;</b><span>البرمجة</span></div>
+          <div class="floating-card card-c"><b>✓</b><span>تعلّم نشط</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="subjects">
+      <div class="container">
+        <header class="section-heading">
+          <div><span class="eyebrow">المحتوى التعليمي</span><h2>المواد الدراسية</h2></div>
+          <p>اختر مجالك التعليمي واستكشف المعرفة بالخطوات المناسبة لك</p>
+        </header>
+        <div class="subject-grid" id="subjectGrid"></div>
+      </div>
+    </section>
+
+    <section class="section lesson-section" id="lessons">
+      <div class="container">
+        <header class="section-heading">
+          <div><span class="eyebrow">تعلّم بالسرعة التي تناسبك</span><h2>أحدث الدروس المنشورة</h2></div>
+        </header>
+        <div class="lesson-toolbar">
+          <label class="search-box">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <input id="lessonSearch" type="search" placeholder="ابحث عن درس أو مادة..." aria-label="البحث عن الدروس">
+          </label>
+          <select id="subjectFilter" aria-label="تصفية حسب المادة"><option value="all">جميع المواد</option></select>
+          <select id="stageFilter" aria-label="تصفية حسب المرحلة">
+            <option value="all">جميع المراحل</option><option value="ابتدائي">المرحلة الابتدائية</option>
+            <option value="متوسط">المرحلة المتوسطة</option><option value="ثانوي">المرحلة الثانوية</option>
+          </select>
+        </div>
+        <div class="lesson-grid" id="lessonGrid" aria-live="polite"></div>
+        <div class="empty-state" id="emptyState" hidden>
+          <span>⌕</span><h3>لا توجد نتائج مطابقة</h3><p>جرّب كلمات بحث أو تصنيفات أخرى.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section">
+      <div class="container split-feature">
+        <div class="feature-copy">
+          <span class="eyebrow">المستقبل يبدأ هنا</span>
+          <h2>المهارات الرقمية والبرمجة</h2>
+          <p>تعلم التفكير الحاسوبي، البرمجة، الأمن الرقمي والذكاء الاصطناعي من خلال أنشطة عملية مبسطة.</p>
+          <ul class="check-list">
+            <li><span>✓</span>مسارات تعلم تفاعلية</li>
+            <li><span>✓</span>مشاريع صغيرة قابلة للتنفيذ</li>
+            <li><span>✓</span>مهارات آمنة ومسؤولة للاستخدام الرقمي</li>
+          </ul>
+          <button class="button button-primary open-skill" type="button" data-title="مسار المهارات الرقمية والبرمجة">استكشف المسارات</button>
+        </div>
+        <div class="skill-cards">
+          <article><span class="skill-icon code">&lt;/&gt;</span><div><b>برمجة أساسية</b><small>المستوى الأول</small></div><i>60%</i></article>
+          <article><span class="skill-icon ai">AI</span><div><b>الذكاء الاصطناعي</b><small>مدخل بسيط</small></div><i>40%</i></article>
+          <article><span class="skill-icon security">◆</span><div><b>الأمن الرقمي</b><small>استخدام آمن</small></div><i>85%</i></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="activities">
+      <div class="container">
+        <header class="section-heading">
+          <div><span class="eyebrow">تعلّم وتطبيق</span><h2>الاختبارات والأنشطة التفاعلية</h2></div>
+        </header>
+        <div class="activity-grid">
+          <article class="activity-card">
+            <span class="activity-icon">✓</span><div><small>اختبار سريع</small><h3>أساسيات الحاسوب</h3><p>10 أسئلة · 15 دقيقة</p></div>
+            <button type="button" class="icon-arrow open-quiz" data-title="اختبار أساسيات الحاسوب" aria-label="بدء الاختبار">←</button>
+          </article>
+          <article class="activity-card">
+            <span class="activity-icon purple">⌘</span><div><small>نشاط برمجي</small><h3>ترتيب الخطوات</h3><p>5 تحديات · مستوى مبتدئ</p></div>
+            <button type="button" class="icon-arrow open-activity" data-title="نشاط ترتيب الخطوات" aria-label="بدء النشاط">←</button>
+          </article>
+          <article class="activity-card">
+            <span class="activity-icon green">∑</span><div><small>تحدي رياضي</small><h3>حل المعادلات</h3><p>12 مسألة · 20 دقيقة</p></div>
+            <button type="button" class="icon-arrow open-activity" data-title="تحدي حل المعادلات" aria-label="بدء التحدي">←</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section library-section" id="library">
+      <div class="container">
+        <header class="section-heading">
+          <div><span class="eyebrow">مصادر موثوقة ومحتوى منظم</span><h2>مكتبة الكتب والملفات</h2></div>
+          <button class="button button-outline" type="button" id="showLibrary">عرض المكتبة</button>
+        </header>
+        <div class="library-grid" id="libraryGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="news">
+      <div class="container">
+        <header class="section-heading">
+          <div><span class="eyebrow">من المدينة إلى كل مكان</span><h2>الأخبار والمبادرات</h2></div>
+        </header>
+        <div class="news-grid" id="newsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section teachers-section" id="teachers">
+      <div class="container teacher-layout">
+        <div>
+          <span class="eyebrow">مساحة المعلم</span>
+          <h2>أدوات تساعدك على صنع تجربة تعلم أفضل</h2>
+          <p>خطط للدروس، وشارك النشاطات، وتابع تقدم التعلم من مكان واحد.</p>
+        </div>
+        <div class="teacher-actions">
+          <button type="button" class="teacher-action open-teacher" data-title="إنشاء درس جديد"><span>＋</span><b>إنشاء درس</b></button>
+          <button type="button" class="teacher-action open-teacher" data-title="مشاركة نشاط"><span>↗</span><b>مشاركة نشاط</b></button>
+          <button type="button" class="teacher-action open-teacher" data-title="أرشفة المصادر"><span>▤</span><b>أرشفة المصادر</b></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-copy">
+          <span class="eyebrow">تواصل معنا</span>
+          <h2>نساعدك للوصول إلى المحتوى المناسب</h2>
+          <p>أرسل ملاحظتك أو اقتراحك وسنرد عليك في أقرب وقت ممكن.</p>
+        </div>
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <label>الاسم<input name="name" type="text" autocomplete="name" required></label>
+            <label>البريد الإلكتروني<input name="email" type="email" autocomplete="email" required></label>
+          </div>
+          <label>الرسالة<textarea name="message" rows="4" required></textarea></label>
+          <p class="form-error" id="formError" role="alert"></p>
+          <button class="button button-primary" type="submit">إرسال الرسالة</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#top">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 5 6 15v18l18 10 18-10V15L24 5Z"/><path d="M24 11v26M12 18l12 7 12-7M12 30l12-7 12 7"/></svg></span>
+          <span><strong>مدينة الهلالية الرقمية</strong><small>بوابة المعرفة والابتكار</small></span>
+        </a>
+        <p>منصة تعليمية مجانية لأطفال وشباب وأهل مدينة الهلالية.</p>
+      </div>
+      <div><h3>روابط سريعة</h3><a href="#subjects">المواد الدراسية</a><a href="#lessons">الدروس</a><a href="#library">المكتبة</a></div>
+      <div><h3>المساعدة</h3><a href="#teachers">المعلّمون</a><a href="#contact">تواصل معنا</a><a href="#news">الأخبار</a></div>
+      <div><h3>المكان</h3><p>مدينة الهلالية<br>ولاية الجزيرة<br>السودان</p></div>
+    </div>
+    <div class="container footer-bottom"><span>© <b id="year"></b> مدينة الهلالية الرقمية</span><span>تعلم • ابتكر • انطلق</span></div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="العودة إلى أعلى الصفحة">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog class="lesson-modal" id="lessonModal">
+    <div class="modal-header">
+      <div><small id="modalSubject"></small><h2 id="modalTitle"></h2></div>
+      <button type="button" id="closeModal" aria-label="إغلاق">×</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </dialog>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
